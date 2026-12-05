@@ -4,6 +4,8 @@ OCR-Aを、ANSI X3.17-1977の寸法に沿った中心線から組み立て直し
 
 *A variable OCR-A rebuilt from the ANSI X3.17-1977 centerlines, with weight, roundness and slant axes. See [LICENSE](LICENSE) for the terms (free to use; no fee may be charged for distribution).*
 
+解説と見本: [書体ラボ「OCR-A のバリアブルフォント OCR-A Axis」](https://fonts.pronama.jp/posts/ocra-axis)
+
 ![見本](preview.png)
 
 ## 軸
